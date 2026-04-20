@@ -74,6 +74,5 @@ Aplicación funcional que simula un flujo completo de interacción usuario-juego
 
 ## 🔮 Mejoras Futuras
   
-- Persistencia de datos (MongoDB)  
-- Implementación de multijugador en tiempo real  
+- Persistencia de datos (MongoDB)   
 - Mejora de arquitectura (modularización del código)  
