@@ -22,7 +22,8 @@ Lógica del juego y manipulación del DOM
 **Git**  
 Control de versiones  
 
-**GitHub**  
+**GitHub** 
+ 
 Repositorio y despliegue del proyecto  
 
 ---
