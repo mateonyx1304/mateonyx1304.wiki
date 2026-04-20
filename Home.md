@@ -4,8 +4,8 @@ Aquí podrás encontrar todas las secciones para poder implementar tu proyecto d
 
 ## Índice de navegación
 
-[Explicación del proyecto](./Proyecto)
+[Explicación del proyecto Mokepon](./Proyecto)
 
-[Arquitectura](./Arquitectura)
+[Arquitectura Mokepon](./Arquitectura)
 
-[Documentación](./Documentación)
+[Documentación Mokepon](./Documentación)
