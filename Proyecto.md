@@ -4,15 +4,15 @@
 
 Desarrollo de un videojuego web interactivo tipo combate por turnos, donde el usuario selecciona una mascota (Mokepon), recorre un mapa y ejecuta ataques contra un enemigo controlado por lógica del sistema.
 
----
+-
 
 El proyecto fue construido aplicando principios de programación estructurada y manipulación del DOM para gestionar estados del juego, renderizado dinámico de elementos y lógica de combate.
 
----
+-
 
 🛠️ Tecnologías y Herramientas
 
----
+-
 
 HTML: estructura de la aplicación
 
